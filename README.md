@@ -23,3 +23,6 @@ Quizzes, completed attempts and theme preferences are stored in `localStorage` f
 
 See [FEATURES.md](FEATURES.md) for the manual QA checklist.
 
+## Licence
+
+Quizcraft is released under the [MIT Licence](LICENSE).
