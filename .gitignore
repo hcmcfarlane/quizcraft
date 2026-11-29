@@ -1,0 +1,43 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings and temporary files
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs and Python bytecode
+*.log
+__pycache__/
+*.py[cod]
+
+# Node dependencies and package manager caches
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# React build output and tool caches
+/build/
+/dist/
+.next/
+/.output/
+/out/
+.cache/
+.parcel-cache/
+.vite/
+*.tsbuildinfo
+
+# Test coverage
+coverage/
+.nyc_output/
