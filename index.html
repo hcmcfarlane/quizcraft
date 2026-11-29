@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create, organise and play quizzes in your browser.">
+  <title>Quizcraft</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="header-inner">
+      <a class="brand" href="#library" data-screen="library"><span class="brand-mark" aria-hidden="true">✦</span>Quizcraft<span class="brand-dot">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#library" data-screen="library"><span class="nav-icon" aria-hidden="true">▦</span> Library</a>
+        <a href="#history" data-screen="history"><span class="nav-icon" aria-hidden="true">◷</span> History</a>
+      </nav>
+      <button class="theme-button" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">☾</button>
+    </div>
+  </header>
+  <main id="main" class="main" tabindex="-1">
+    <section id="library" aria-labelledby="library-title" hidden>
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✦</span> YOUR QUIZ WORKSPACE</p>
+          <h1 id="library-title">Quiz library<span>.</span></h1>
+          <p>Create, collect, and play your own quizzes.</p>
+          <button class="button primary hero-button" type="button" onclick="openEditor()"><span aria-hidden="true">＋</span> New quiz</button>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+          <span class="art-spark spark-one">✦</span><span class="art-spark spark-two">✧</span><span class="art-spark spark-three">✦</span>
+          <div class="art-sheet art-back"></div><div class="art-sheet art-front"><span>?</span><i></i><i></i></div>
+        </div>
+      </div>
+      <div class="library-heading"><h2>Your quizzes</h2><span id="library-count"></span></div>
+      <div class="toolbar" aria-label="Quiz filters">
+        <label class="search-box"><span aria-hidden="true" class="search-icon"></span><span class="sr-only">Search quizzes</span><input type="search" id="quiz-search" placeholder="Search quizzes…"></label>
+        <label class="select-box"><span class="sr-only">Category</span><select id="category-filter"><option value="">All categories</option></select></label>
+        <label class="select-box sort-box"><span class="sr-only">Sort quizzes</span><select id="quiz-sort"><option value="updated">Last modified</option><option value="title">Title A–Z</option><option value="score">Best score</option></select></label>
+        <button class="button favourite-filter" id="favourite-filter" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> Favourites</button>
+      </div>
+      <div class="quiz-grid" id="quiz-grid"></div>
+    </section>
+    <section id="editor" aria-label="Quiz editor" hidden></section>
+    <section id="player" aria-label="Quiz player" hidden></section>
+    <section id="results" aria-label="Quiz results" hidden></section>
+    <section id="history" aria-label="Attempt history" hidden></section>
+  </main>
+  <footer class="footer"><div><span><b>✦</b> Quizcraft</span><span>Saved in this browser</span></div></footer>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+  <dialog id="confirmation" class="dialog" aria-labelledby="dialog-title" aria-describedby="dialog-copy">
+    <form method="dialog">
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-copy"></p>
+      <div class="dialog-actions">
+        <button class="button" value="cancel" autofocus>Cancel</button>
+        <button class="button danger" id="dialog-confirm" value="confirm"></button>
+      </div>
+    </form>
+  </dialog>
+  <script defer src="js/examples.js"></script>
+  <script defer src="js/state.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/dialogs.js"></script>
+  <script defer src="js/notifications.js"></script>
+  <script defer src="js/theme.js"></script>
+  <script defer src="js/navigation.js"></script>
+  <script defer src="js/search.js"></script>
+  <script defer src="js/filters.js"></script>
+  <script defer src="js/quizCard.js"></script>
+  <script defer src="js/favourites.js"></script>
+  <script defer src="js/quizActions.js"></script>
+  <script defer src="js/quizLibrary.js"></script>
+  <script defer src="js/quizSettings.js"></script>
+  <script defer src="js/answerEditor.js"></script>
+  <script defer src="js/questionOrder.js"></script>
+  <script defer src="js/questionEditor.js"></script>
+  <script defer src="js/validation.js"></script>
+  <script defer src="js/quizEditor.js"></script>
+  <script defer src="js/quizPreview.js"></script>
+  <script defer src="js/progress.js"></script>
+  <script defer src="js/playerNavigation.js"></script>
+  <script defer src="js/quizPlayer.js"></script>
+  <script defer src="js/scoring.js"></script>
+  <script defer src="js/answerReview.js"></script>
+  <script defer src="js/results.js"></script>
+  <script defer src="js/history.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
